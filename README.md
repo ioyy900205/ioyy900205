@@ -11,19 +11,25 @@
 
 ## 👋 About · 关于我
 
-I am **Liang Liu (liuliang)**, a researcher in **speech enhancement** and **audio signal processing**. I build real-time speech front-ends, study what actually makes neural networks work, and use AI agents to make research workflows reproducible.
+I am **Liang Liu (liuliang)**. My current work covers the **speech front-end** end to end: noise suppression, dereverberation, echo cancellation, microphone arrays and separation, and front-ends tuned for speech recognition. Before moving to speech, I worked on **image AI**. I also use AI agents to make research workflows reproducible.
 
-我是**刘亮**，从事**语音增强与音频信号处理**研究：做实时语音前端，关心神经网络里真正起作用的机制，也用 AI Agent 把科研流程做得更可复用。
+我是**刘亮**，目前主要做**语音前端**，降噪、去混响、回声消除、麦克风阵列、语音分离以及面向识别的前端基本都做；早年做的是**图像方向的 AI**。我也用 AI Agent 把科研流程做得更可复用。
 
-## 🔬 Research Interests · 研究方向
+## 🔬 Research · 研究方向
+
+**Now · 当前：Speech front-end · 语音前端**
 
 | English | 中文 |
 | --- | --- |
-| Real-time and causal speech enhancement | 实时 / 因果语音增强 |
-| Multi-channel audio, microphone arrays, spatial signal processing | 多通道音频、麦克风阵列与空间信号处理 |
-| Speech enhancement for automatic speech recognition | 面向语音识别的语音增强前端 |
-| Efficient audio systems and reproducible experiments | 高效音频系统与可复现实验 |
-| AI-assisted research engineering | AI 辅助的科研与工程工作流 |
+| Noise suppression and speech enhancement | 降噪与语音增强 |
+| Dereverberation | 去混响 |
+| Acoustic echo cancellation | 回声消除 |
+| Microphone arrays and beamforming | 麦克风阵列与波束形成 |
+| Speech separation | 语音分离 |
+| Front-ends for speech recognition | 面向语音识别的前端 |
+| Real-time, causal and efficient deployment | 实时、因果与高效部署 |
+
+**Before · 过去：Image AI · 图像方向的 AI** — image classification, object detection, image restoration · 图像分类、目标检测、图像复原
 
 ## 📄 Publication · 论文
 
