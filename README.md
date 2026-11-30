@@ -40,28 +40,24 @@ I am **Liang Liu (liuliang)**, currently at **[Unisound](https://www.unisound.co
 > A simple, direct mapping network for single-channel speech enhancement, built from lightweight GLFB blocks.
 > 不依赖掩码、直接做谱映射的单通道语音增强网络，由轻量的 GLFB 模块堆叠而成。
 
-## 🏆 Honors · 荣誉
-
-| Award | 奖项 |
-| --- | --- |
-| National Scholarship | 国家奖学金 |
-| Outstanding Ph.D. Graduate | 优秀博士 |
-| Outstanding Graduate Student | 优秀研究生 |
-| Graduate Special-Class Scholarship | 研究生特等奖学金 |
-| Best Poster Award, ICONE-22 (Prague, Czech Republic, 2014) | 第 22 届国际核工程大会（捷克布拉格）最佳海报奖 |
-
 ## 💼 Work · 工作
 
-| Affiliation | 单位 |
-| --- | --- |
-| Unisound — speech front-end (current) | 云知声 — 语音前端（当前） |
+**Unisound 云知声** — speech front-end (current) · 语音前端（当前）
 
-## 🎓 Education · 教育
+<details>
+<summary><b>🏆 Honors & 🎓 Education · 荣誉与教育</b></summary>
 
-| Degree | 学位 |
-| --- | --- |
-| Ph.D., North China Electric Power University, 2017 | 博士，华北电力大学 |
-| B.S. (dual degree), Wuhan University & Wuhan University of Technology, 2012 | 学士（双学位），武汉大学 / 武汉理工大学 |
+<br>
+
+**Honors · 荣誉**<br>
+National Scholarship · Outstanding Ph.D. Graduate · Outstanding Graduate Student · Graduate Special-Class Scholarship · Best Poster Award, ICONE-22 (Prague, 2014)<br>
+国家奖学金 · 优秀博士 · 优秀研究生 · 研究生特等奖学金 · 第 22 届国际核工程大会（布拉格）最佳海报奖
+
+**Education · 教育**<br>
+Ph.D., North China Electric Power University, 2017 · 博士，华北电力大学<br>
+B.S. (dual degree), Wuhan University & Wuhan University of Technology, 2012 · 学士（双学位），武汉大学 / 武汉理工大学
+
+</details>
 
 ## 🛠 Projects · 项目
 
