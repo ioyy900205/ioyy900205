@@ -29,10 +29,7 @@ I work on **speech enhancement**, **audio signal processing** and **AI-assisted 
 | Project | Focus |
 | --- | --- |
 | [DNN separation mechanisms](https://github.com/ioyy900205/DNN-separation-mechanisms) | Minimal implementations and explanations of core neural-network mechanisms |
-| [Room impulse response](https://github.com/ioyy900205/About-Room-Impulse-Response) | Survey of RIR generation methods |
-| [Audio library benchmarks](https://github.com/ioyy900205/audio-library-speed-comparison) | Comparative audio I/O performance experiments |
 | [Research agent skills](https://github.com/ioyy900205/skills) | Reusable AI agent workflows for research and engineering |
-| [arXiv paper expert](https://github.com/ioyy900205/arxiv_paper_expert_liang) | Automated paper discovery and analysis |
 
 ### Writing
 
