@@ -11,9 +11,9 @@
 
 ## 👋 About · 关于我
 
-I am **Liang Liu (liuliang)**. My current work covers the **speech front-end** end to end: noise suppression, dereverberation, echo cancellation, microphone arrays and separation, and front-ends tuned for speech recognition. Before moving to speech, I worked on **image AI**. I also use AI agents to make research workflows reproducible.
+I am **Liang Liu (liuliang)**, currently at **[Unisound](https://www.unisound.com/)**. My work covers the **speech front-end** end to end: noise suppression, dereverberation, echo cancellation, microphone arrays and separation, and front-ends tuned for speech recognition. Before moving to speech, I worked on **image AI**. I also use AI agents to make research workflows reproducible.
 
-我是**刘亮**，目前主要做**语音前端**，降噪、去混响、回声消除、麦克风阵列、语音分离以及面向识别的前端基本都做；早年做的是**图像方向的 AI**。我也用 AI Agent 把科研流程做得更可复用。
+我是**刘亮**，目前在**[云知声](https://www.unisound.com/)**工作，主要做**语音前端**，降噪、去混响、回声消除、麦克风阵列、语音分离以及面向识别的前端基本都做；早年做的是**图像方向的 AI**。我也用 AI Agent 把科研流程做得更可复用。
 
 ## 🔬 Research · 研究方向
 
@@ -49,6 +49,12 @@ I am **Liang Liu (liuliang)**. My current work covers the **speech front-end** e
 | Outstanding Graduate Student | 优秀研究生 |
 | Graduate Special-Class Scholarship | 研究生特等奖学金 |
 | Best Poster Award, ICONE-22 (Prague, Czech Republic, 2014) | 第 22 届国际核工程大会（捷克布拉格）最佳海报奖 |
+
+## 💼 Work · 工作
+
+| Affiliation | 单位 |
+| --- | --- |
+| Unisound — speech front-end (current) | 云知声 — 语音前端（当前） |
 
 ## 🎓 Education · 教育
 
