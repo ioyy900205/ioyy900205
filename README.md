@@ -28,7 +28,6 @@ I work on **speech enhancement**, **audio signal processing** and **AI-assisted 
 
 | Project | Focus |
 | --- | --- |
-| [DNN separation mechanisms](https://github.com/ioyy900205/DNN-separation-mechanisms) | Minimal implementations and explanations of core neural-network mechanisms |
 | [Research agent skills](https://github.com/ioyy900205/skills) | Reusable AI agent workflows for research and engineering |
 
 ### Writing
