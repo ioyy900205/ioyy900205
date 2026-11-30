@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ioyy900205.github.io/"><img src="assets/banner.png" alt="liuliang — Speech Enhancement · Audio Signal Processing · AI for Research" width="100%"></a>
+  <a href="https://ioyy900205.github.io/"><img src="assets/banner.png" alt="liuliang — Speech Separation · Speech Enhancement · In-Car Multi-Channel" width="100%"></a>
 </p>
 
 <p align="center">
@@ -11,23 +11,25 @@
 
 ## 👋 About · 关于我
 
-I am **Liang Liu (liuliang)**, currently at **[Unisound](https://www.unisound.com/)**. My work covers the **speech front-end** end to end: noise suppression, dereverberation, echo cancellation, microphone arrays and separation, and front-ends tuned for speech recognition. Before moving to speech, I worked on **image AI**. I also use AI agents to make research workflows reproducible.
+I am **Liang Liu (liuliang)**, a **speech separation & enhancement researcher** at **[Unisound](https://www.unisound.com/)**, focusing on **in-car multi-channel audio**: multi-speaker separation, target speaker extraction, audio-visual speech separation, in-car zone separation, plus noise suppression and dereverberation. My work has shipped in in-car and speech enhancement products. Before speech, I worked on image AI.
 
-我是**刘亮**，目前在**[云知声](https://www.unisound.com/)**工作，主要做**语音前端**，降噪、去混响、回声消除、麦克风阵列、语音分离以及面向识别的前端基本都做；早年做的是**图像方向的 AI**。我也用 AI Agent 把科研流程做得更可复用。
+我是**刘亮**，在**[云知声](https://www.unisound.com/)**做**语音分离与增强**，重点是**车载多通道**场景：多说话人分离、目标说话人提取、音视频语音分离、车载多音区分离，以及降噪与去混响。车载和语音增强方向都有产品落地。早年做的是图像方向的 AI。
 
 ## 🔬 Research · 研究方向
 
-**Now · 当前：Speech front-end · 语音前端**
+**Now · 当前：Speech separation & enhancement · 语音分离与增强**
 
 | English | 中文 |
 | --- | --- |
+| Speech separation: multi-speaker separation, target speaker extraction | 语音分离：多说话人分离、目标说话人提取 |
+| Audio-visual speech separation | 音视频语音分离 |
+| In-car multi-channel speech separation (zone separation, in-cabin noise) | 车载多通道语音分离（分音区、抗车内噪声） |
 | Noise suppression and speech enhancement | 降噪与语音增强 |
 | Dereverberation | 去混响 |
-| Acoustic echo cancellation | 回声消除 |
-| Microphone arrays and beamforming | 麦克风阵列与波束形成 |
-| Speech separation | 语音分离 |
 | Front-ends for speech recognition | 面向语音识别的前端 |
 | Real-time, causal and efficient deployment | 实时、因果与高效部署 |
+
+**Shipped · 产品落地** — in-car voice and speech enhancement products · 车载语音、语音增强
 
 **Before · 过去：Image AI · 图像方向的 AI** — image classification, object detection, image restoration · 图像分类、目标检测、图像复原
 
@@ -42,7 +44,7 @@ I am **Liang Liu (liuliang)**, currently at **[Unisound](https://www.unisound.co
 
 ## 💼 Work · 工作
 
-**Unisound 云知声** — speech front-end (current) · 语音前端（当前）
+**Unisound 云知声** — speech separation & enhancement (current) · 语音分离与增强（当前）
 
 <details>
 <summary><b>🏆 Honors & 🎓 Education · 荣誉与教育</b></summary>
