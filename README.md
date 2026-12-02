@@ -66,6 +66,7 @@ B.S. (dual degree), Wuhan University & Wuhan University of Technology, 2012 · �
 | Project | Focus · 内容 |
 | --- | --- |
 | [MFNet](https://github.com/ioyy900205/MFNet) | Audio samples for the Interspeech 2023 paper · 论文音频样例 |
+| [PaperDeck](https://github.com/ioyy900205/paperdeck) | Conclusion-first 4-slide paper decks; every number is traced to the source PDF · 把论文做成 4 页结论先行的组会 PPT，每个数字都回溯到原文 |
 | [Research agent skills](https://github.com/ioyy900205/skills) | Reusable AI agent workflows for research and engineering · 可复用的 AI Agent 科研与工程工作流 |
 
 ## ✍️ Writing · 写作
