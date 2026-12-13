@@ -6,14 +6,15 @@
   <a href="https://ioyy900205.github.io/"><img src="https://img.shields.io/badge/Homepage-个人主页-426757?style=flat-square" alt="Homepage"></a>
   <a href="https://www.isca-archive.org/interspeech_2023/liu23c_interspeech.html"><img src="https://img.shields.io/badge/Interspeech_2023-MFNet-d6aa5a?style=flat-square" alt="Interspeech 2023 MFNet"></a>
   <a href="https://arxiv.org/abs/2306.04286"><img src="https://img.shields.io/badge/arXiv-2306.04286-b31b1b?style=flat-square" alt="arXiv"></a>
-  <a href="https://ioyy900205.github.io/thoughts/ai/"><img src="https://img.shields.io/badge/Tech_Notes-技术笔记_71-1c211f?style=flat-square" alt="Tech notes"></a>
+  <a href="https://ioyy900205.github.io/thoughts/ai/"><img src="https://img.shields.io/badge/Tech_Notes-技术笔记_70+-1c211f?style=flat-square" alt="Tech notes"></a>
+  <a href="mailto:ioyy900205@gmail.com"><img src="https://img.shields.io/badge/Email-ioyy900205%40gmail.com-5b6560?style=flat-square" alt="Email"></a>
 </p>
 
 ## 👋 About · 关于我
 
 I am **Liang Liu (liuliang)**, a **speech separation & enhancement researcher** at **[Unisound](https://www.unisound.com/)**, focusing on **in-car multi-channel audio**: multi-speaker separation, target speaker extraction, audio-visual speech separation, in-car zone separation, plus noise suppression and dereverberation. My work has shipped in in-car and speech enhancement products. Before speech, I worked on image AI.
 
-我是**刘亮**，在**[云知声](https://www.unisound.com/)**做**语音分离与增强**，重点是**车载多通道**场景：多说话人分离、目标说话人提取、音视频语音分离、车载多音区分离，以及降噪与去混响。车载和语音增强方向都有产品落地。早年做的是图像方向的 AI。
+我是<b>刘亮</b>，在<b><a href="https://www.unisound.com/">云知声</a></b>做<b>语音分离与增强</b>，重点是<b>车载多通道</b>场景：多说话人分离、目标说话人提取、音视频语音分离、车载多音区分离，以及降噪与去混响。车载和语音增强方向都有产品落地。早年做的是图像方向的 AI。
 
 ## 🔬 Research · 研究方向
 
@@ -63,6 +64,8 @@ B.S. (dual degree), Wuhan University & Wuhan University of Technology, 2012 · �
 
 ## 🛠 Projects · 项目
 
+In-car speech algorithms & reproducible AI research workflows · 车载语音算法与可溯源、可复用的 AI 科研工程工具链
+
 | Project | Focus · 内容 |
 | --- | --- |
 | [MFNet](https://github.com/ioyy900205/MFNet) | Audio samples for the Interspeech 2023 paper · 论文音频样例 |
@@ -71,7 +74,7 @@ B.S. (dual degree), Wuhan University & Wuhan University of Technology, 2012 · �
 
 ## ✍️ Writing · 写作
 
-71 technical notes on speech enhancement, deep learning and engineering practice, plus ongoing essays, at **[ioyy900205.github.io](https://ioyy900205.github.io/)**.
-71 篇关于语音增强、深度学习与工程实践的技术笔记，以及持续更新的随想，都在个人主页。
+70+ technical notes on speech enhancement, deep learning and engineering practice, plus ongoing essays, at **[ioyy900205.github.io](https://ioyy900205.github.io/)**.
+70+ 篇关于语音增强、深度学习与工程实践的技术笔记，以及持续更新的随想，都在 **[个人主页](https://ioyy900205.github.io/)**。
 
 <p align="center"><sub>Projects I follow are in my <a href="https://github.com/ioyy900205?tab=stars">stars</a> · 关注的开源项目见 Stars</sub></p>
